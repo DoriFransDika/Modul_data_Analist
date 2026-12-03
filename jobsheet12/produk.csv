@@ -1,0 +1,25 @@
+id_produk,nama_produk,kategori,harga_modal,harga_jual
+P001,Beras Solok 5 kg,Sembako,62000,72000
+P002,Minyak Goreng 2 L,Sembako,31000,36500
+P003,Gula Pasir 1 kg,Sembako,14500,17500
+P004,Telur Ayam 1 kg,Sembako,24500,28500
+P005,Tepung Terigu 1 kg,Sembako,10500,13000
+P006,Rendang Kemasan 250 g,Makanan Olahan,61000,82000
+P007,Keripik Balado 200 g,Makanan Olahan,16000,22000
+P008,Dendeng Batokok 200 g,Makanan Olahan,39800,55000
+P009,Kerupuk Sanjai 250 g,Makanan Olahan,13500,18000
+P010,Mie Instan (5 pcs),Makanan Olahan,12000,15000
+P011,Kopi Bubuk Solok 250 g,Minuman,32200,45000
+P012,Teh Celup 25 pcs,Minuman,7500,10500
+P013,"Air Mineral 1,5 L",Minuman,4000,5500
+P014,Susu Kental Manis 370 g,Minuman,10000,13500
+P015,Sirup Markisa 620 ml,Minuman,20500,28000
+P016,Sabun Mandi (3 pcs),Kebutuhan Rumah,8800,12500
+P017,Deterjen Bubuk 800 g,Kebutuhan Rumah,17000,23000
+P018,Pasta Gigi 190 g,Kebutuhan Rumah,10000,13500
+P019,Tisu Wajah 250 lembar,Kebutuhan Rumah,11000,15000
+P020,Sabun Cuci Piring 780 ml,Kebutuhan Rumah,10500,14000
+P021,Popok Bayi M (20 pcs),Ibu & Anak,56100,69000
+P022,Minyak Telon 60 ml,Ibu & Anak,19200,24500
+P023,Biskuit Bayi 120 g,Ibu & Anak,17500,21500
+P024,Susu Formula 400 g,Ibu & Anak,57000,70000
